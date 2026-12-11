@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="title desc">
+  <title id="title">Proposta Clara</title><desc id="desc">Símbolo P mais e nome Proposta Clara</desc>
+  <rect width="640" height="180" rx="34" fill="#102C3C"/>
+  <rect x="36" y="36" width="108" height="108" rx="30" fill="#24B9A8"/>
+  <text x="90" y="111" text-anchor="middle" font-family="Arial,sans-serif" font-size="58" font-weight="800" fill="#102C3C">P</text>
+  <text x="122" y="95" font-family="Arial,sans-serif" font-size="30" font-weight="800" fill="#102C3C">+</text>
+  <text x="180" y="101" font-family="Arial,sans-serif" font-size="40" font-weight="800" fill="#F8FAFC">Proposta</text>
+  <text x="450" y="101" font-family="Arial,sans-serif" font-size="40" font-weight="400" fill="#24B9A8">Clara</text>
+</svg>
