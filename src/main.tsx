@@ -175,7 +175,7 @@ function App() {
 
     <main className="page-shell">
       <div className="workspace-heading">
-        <div><p className="section-kicker">Área de trabalho</p><h1>{proposal.number ? `Proposta ${proposal.number}` : 'Nova proposta'}</h1><p className="heading-help">Edite os dados e acompanhe o documento pronto para enviar.</p></div>
+        <div className="heading-main"><p className="section-kicker">Proposta Clara / Editor</p><h1>Editar proposta</h1><p className="heading-help">{proposal.number || 'Nova proposta'} · altere os dados e acompanhe o documento em tempo real.</p></div>
         <span className={`status-badge status-${proposal.status}`}><i />{statusLabel(proposal.status)}</span>
       </div>
 
@@ -188,7 +188,7 @@ function App() {
 
       <div className="workspace">
         <section className="editor-panel" aria-label="Editor de proposta">
-          <div className="panel-heading"><div><span className="panel-index">01</span><div><h2>Dados da proposta</h2><p>Preencha o essencial. O documento se atualiza na hora.</p></div></div><UserRound size={18} /></div>
+          <div className="panel-heading"><div><span className="panel-index">01</span><div><h2>Conteúdo da proposta</h2><p>Cliente, itens e condições comerciais em um só lugar.</p></div></div><FileText size={18} /></div>
 
           <fieldset><legend>Cliente e negócio</legend><div className="field-grid">
             <label>Seu nome ou negócio<input value={proposal.professionalName} onChange={(e) => update({ professionalName: e.target.value })} placeholder="Ex.: Estúdio Aurora" /></label>
@@ -208,7 +208,7 @@ function App() {
           <fieldset><legend>Condições comerciais</legend><div className="field-grid"><label>Prazo de entrega<input value={proposal.deadline} onChange={(e) => update({ deadline: e.target.value })} placeholder="Ex.: 10 dias úteis" /></label><label>Validade<input value={proposal.validUntil} onChange={(e) => update({ validUntil: e.target.value })} placeholder="Ex.: 7 dias" /></label><label className="wide">Condições de pagamento<input value={proposal.paymentTerms} onChange={(e) => update({ paymentTerms: e.target.value })} placeholder="Ex.: 50% na aprovação e 50% na entrega" /></label><label className="wide">Observações e o que está incluso<textarea value={proposal.notes} onChange={(e) => update({ notes: e.target.value })} rows={3} placeholder="Inclua limites, materiais, revisões ou informações importantes." /></label></div></fieldset>
         </section>
 
-        <aside className="preview-column" aria-label="Prévia do documento"><div className="preview-toolbar"><div><span className="section-kicker">Documento</span><h2>Prévia para o cliente</h2></div><div className="preview-actions"><button className="button outline" type="button" onClick={() => window.print()}><Printer size={16} /> PDF / imprimir</button><button className="button primary" type="button" onClick={copyMessage}><Clipboard size={16} /> WhatsApp</button></div></div>
+        <aside className="preview-column" aria-label="Prévia do documento"><div className="preview-toolbar"><div><span className="section-kicker">Documento em tempo real</span><h2>Prévia para o cliente</h2></div><div className="preview-actions"><button className="button outline" type="button" onClick={() => window.print()}><Printer size={16} /> PDF / imprimir</button><button className="button primary" type="button" onClick={copyMessage}><Clipboard size={16} /> WhatsApp</button></div></div>
           <article className="proposal-paper" style={{ '--accent': proposal.brandColor || brand.accentColor } as CSSProperties}>
             <div className="paper-brand"><div className="paper-identity">{(proposal.brandLogo || brand.logoDataUrl) ? <img src={proposal.brandLogo || brand.logoDataUrl} alt="Logotipo do negócio" /> : <div className="paper-mark">P<span>+</span></div>}<div><strong>{proposal.professionalName || 'Seu negócio'}</strong><small>{proposal.professionalContact || 'Seu contato'}</small></div></div><div className="paper-meta"><span>PROPOSTA</span><b>{proposal.number || 'NOVA'}</b></div></div>
             <div className="paper-client"><span>PARA</span><strong>{proposal.clientName || 'Nome do cliente'}</strong>{proposal.clientContact && <small>{proposal.clientContact}</small>}</div>
