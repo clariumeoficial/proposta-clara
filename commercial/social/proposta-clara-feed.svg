@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Proposta Clara — orçamentos profissionais</title>
+  <desc id="desc">Arte comercial da Clariume para apresentar o Proposta Clara.</desc>
+  <rect width="1080" height="1080" fill="#0F172A"/>
+  <circle cx="920" cy="130" r="220" fill="#14B8A6" opacity=".16"/>
+  <circle cx="100" cy="980" r="240" fill="#14B8A6" opacity=".10"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="88" y="76" width="52" height="52" rx="14" fill="#14B8A6"/>
+    <path d="M104 99h20v7h-20zm0 14h14v7h-14z" fill="#0F172A"/>
+    <text x="158" y="110" fill="#F8FAFC" font-size="24" font-weight="700" letter-spacing="2">CLARIUME</text>
+    <text x="88" y="290" fill="#14B8A6" font-size="22" font-weight="700" letter-spacing="3">PARA AUTÔNOMOS</text>
+    <text x="88" y="380" fill="#F8FAFC" font-size="76" font-weight="800">Proposta</text>
+    <text x="88" y="462" fill="#F8FAFC" font-size="76" font-weight="800">Clara.</text>
+    <text x="88" y="530" fill="#CBD5E1" font-size="28">Orçamentos profissionais, sem planilha.</text>
+    <rect x="88" y="610" width="904" height="278" rx="18" fill="#F8FAFC"/>
+    <rect x="122" y="650" width="58" height="58" rx="14" fill="#14B8A6"/>
+    <path d="M140 674h22v8h-22zm0 16h15v8h-15z" fill="#0F172A"/>
+    <text x="205" y="686" fill="#0F172A" font-size="23" font-weight="800">PROPOSTA PC-0001</text>
+    <text x="122" y="754" fill="#64748B" font-size="18">CLIENTE</text>
+    <text x="122" y="783" fill="#0F172A" font-size="24" font-weight="700">Nome do cliente</text>
+    <text x="500" y="754" fill="#64748B" font-size="18">TOTAL</text>
+    <text x="500" y="783" fill="#0F172A" font-size="24" font-weight="700">R$ 1.850,00</text>
+    <path d="M122 820h836" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="122" y="855" fill="#64748B" font-size="18">Itens, condições, validade e mensagem pronta para enviar.</text>
+    <text x="88" y="986" fill="#F8FAFC" font-size="25" font-weight="700">Pagamento único · R$ 39</text>
+    <text x="992" y="986" text-anchor="end" fill="#14B8A6" font-size="23" font-weight="700">clariume</text>
+  </g>
+</svg>
