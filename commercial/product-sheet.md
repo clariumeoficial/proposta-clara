@@ -14,21 +14,29 @@ MEIs, freelancers, designers, técnicos, consultores, profissionais criativos e 
 - Adiciona itens, quantidades, valores e desconto.
 - Calcula subtotal e total em reais.
 - Registra prazo, validade, pagamento e observações.
+- Acompanha o ciclo da proposta: rascunho, enviada, aprovada ou recusada, com datas registradas quando o usuário altera o status.
+- Mostra uma visão geral com propostas enviadas, aprovadas, aguardando resposta, taxa de aprovação, ticket médio aprovado e vencimentos.
+- Oferece uma central com busca, filtros por status/período, ordenação e filtro de vencidas.
+- Lista propostas que precisam de atenção e prepara uma mensagem para acompanhamento manual.
 - Mostra uma prévia comercial pronta para imprimir ou salvar em PDF pelo navegador.
 - Copia uma mensagem resumida para colar no WhatsApp.
-- Salva até 20 propostas no histórico local.
+- Preserva o histórico de propostas no armazenamento local do navegador, sem limite artificial de 20 registros.
 - Exporta e importa backup em JSON.
 - Pode ser instalada como PWA e funciona offline após o primeiro acesso, conforme o suporte do navegador.
 
 ## O que não faz
 
-Não possui login, backend, sincronização, assinatura digital, emissão fiscal, cobrança, integração com WhatsApp Business, envio automático, agenda ou garantia de aprovação do orçamento.
+Não possui login, backend, sincronização entre dispositivos, assinatura digital, emissão fiscal, cobrança, integração com WhatsApp Business, envio automático, agenda ou garantia de aprovação do orçamento. Os indicadores não representam pagamentos recebidos, e datas de registros antigos sem histórico de ciclo não são inventadas.
 
-## Oferta sugerida
+## Oferta comercial
 
-- Pagamento único sugerido: R$ 39,00.
+- Pagamento único: R$ 39,00.
 - Sem mensalidade na oferta inicial.
-- Preço e condições dependem de aprovação e cadastro na plataforma de venda.
+- Checkout: https://chk.eduzz.com/E05N42AK9X
+- Produto Eduzz: 3172961.
+- Suporte: clariume.oficial@gmail.com.
+- O painel da Eduzz consultado em 14/12/2026 exibe o produto como “Pode Vender” e “Ativo”.
+- O prazo de reembolso exibido no cadastro consultado é de 7 dias, com aprovação automática ativada; a comunicação final deve seguir as condições vigentes da Eduzz.
 
 ## FAQ
 
@@ -38,7 +46,7 @@ Não. É uma aplicação web e pode ser instalada na tela inicial como PWA quand
 
 ### Meus dados ficam na nuvem?
 
-Não. Propostas e histórico ficam no dispositivo/navegador. Faça backups regulares; limpar os dados do navegador pode apagar o conteúdo local.
+Não. Propostas e histórico ficam no armazenamento local do navegador (IndexedDB), no dispositivo. Faça backups regulares; limpar os dados do navegador pode apagar o conteúdo local.
 
 ### Posso gerar PDF?
 
@@ -51,3 +59,11 @@ Não. Ela copia a mensagem para você colar no WhatsApp ou outro canal escolhido
 ### Posso usar para qualquer serviço?
 
 Sim, desde que a proposta seja adequada ao seu trabalho e você revise valores, prazos e condições antes de enviar.
+
+### O dashboard conta a demonstração?
+
+Não. A demonstração e rascunhos ficam fora dos indicadores comerciais. A visão geral usa somente propostas salvas no histórico deste dispositivo.
+
+### O sistema acompanha o cliente automaticamente?
+
+Não. Ele mostra propostas enviadas ou vencidas que merecem atenção e prepara uma mensagem para você copiar e enviar manualmente.

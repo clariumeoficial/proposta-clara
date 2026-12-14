@@ -7,5 +7,7 @@ dist/
 coverage/
 *.log
 *.tsbuildinfo
+test-results/
+artifacts/qa/
 vite.config.js
 vite.config.d.ts
